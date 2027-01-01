@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TaskFlow — Complete Frontend To-Do List
 
 A browser-based task manager built with HTML, CSS and vanilla JavaScript ES modules.
@@ -88,3 +89,6 @@ todo-list-complete/
 ## Data privacy
 
 Tasks and attachment contents stay in this browser's Local Storage unless you export them. Do not store passwords, confidential documents or sensitive personal information in this demo.
+=======
+# todo-list-app
+>>>>>>> c30f3fdeb19b94a18f32c43bf1e22c504a1fea45
